@@ -3561,8 +3561,8 @@ file = "mods/railways-0.3.0-beta.2+neoforge-mc1.21.1.jar"
 hash = "64b74ddad661deae1cfe7e8334cfa3d39bb8ef7b761f83595ba0476c4a9bb1d5"
 
 [[files]]
-file = "mods/reeses-sodium-options-neoforge-2.2.7-beta.1+mc1.21.1.jar"
-hash = "bf0d8a110273b759f9655093f142494634349d03e903d12ef98f04e1307bca66"
+file = "mods/reeses-sodium-options-neoforge-2.2.4+mc1.21.1.jar"
+hash = "e4c86cad7c86c3601261441c0282571dc6b1ebeb41b694c11eb58b2becb90b51"
 
 [[files]]
 file = "mods/refurbished_furniture-neoforge-1.21.1-1.0.22.jar"
@@ -3629,12 +3629,12 @@ file = "mods/snassets-1.0.2.jar"
 hash = "63b86ba4b0f837202a867b14b9b1b2b77448fb79cfa531af7f2005a574c36bc7"
 
 [[files]]
-file = "mods/sodium-extra-neoforge-0.9.6-beta.1+mc1.21.1.jar"
-hash = "9d34dc007df4fb4958c6a4787f663cd6770adf923b576f511a90b47da70910d8"
+file = "mods/sodium-extra-neoforge-0.9.5+mc1.21.1.jar"
+hash = "37c33efdee16fc515392fd422b6ec8769cbc1079f6a2eb6cff2072411d511faf"
 
 [[files]]
-file = "mods/sodium-neoforge-0.8.14-beta.2+mc1.21.1.jar"
-hash = "8d0ab05f32963073c0e128281af574eecaedf990429f8aaab9268b983ca2be6c"
+file = "mods/sodium-neoforge-0.8.13+mc1.21.1.jar"
+hash = "575d187b15328d7bddd8a9b1bee64333c22c14735f5780ec49eac0cd5503c08d"
 
 [[files]]
 file = "mods/sophisticatedbackpacks-1.21.1-3.26.23.2263.jar"
