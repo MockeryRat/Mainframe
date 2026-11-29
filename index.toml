@@ -3397,6 +3397,10 @@ file = "mods/gravestone-neoforge-1.21.1-1.0.40.jar"
 hash = "204be9ccb8632a56a87aee9aab4c7874d0f6749f566c07f5dd420d24e24dc8b0"
 
 [[files]]
+file = "mods/gravestone_sable_compat-1.0.0.jar"
+hash = "5edab880eb160fb6fef87c5bf229cad4a89d3fbf7c58a7ee7656e56600832089"
+
+[[files]]
 file = "mods/gravestonecurioscompat-1.21.1-NeoForge-4.2.1.jar"
 hash = "4571b6a7f8003f479e5bd4f591a62dd82e508422341897908c51f3ef93384049"
 
@@ -3653,6 +3657,10 @@ file = "mods/sophisticatedstorage-1.21.1-1.6.19.2234.jar"
 hash = "763b0bcdf835368edb5aaa38a70709d1f8a40082bfb3ad6b2d9cbf1044fa8817"
 
 [[files]]
+file = "mods/sophisticatedstoragecreateintegration-1.21.1-0.1.25.260.jar"
+hash = "8fd5da6ead197808c58e114706f5801ae4f71ab2607b5f3c737bb1bf569d2e72"
+
+[[files]]
 file = "mods/spark-1.10.124-neoforge.jar"
 hash = "647e8a81afbe414dba1df4ba15fd06c5d32d4cb544e68828405e8e074c2e16db"
 
@@ -3691,6 +3699,10 @@ hash = "1a1d73974b57347f245f2fb94952a08c5287ccb32f13ddf216d41eadc90643dc"
 [[files]]
 file = "mods/waystones-neoforge-1.21.1-21.1.47.jar"
 hash = "1b6afa9fd9ec3e2153001353e6a16e84c8d6c94a17257acc61ff3286c5518353"
+
+[[files]]
+file = "mods/waystonessable-2.0.0-SNAPSHOT.jar"
+hash = "dc49a919a6246fcb63fcb3b4bb13cc4725f9c2a4fe5cd5748678d979ae010a86"
 
 [[files]]
 file = "mods/world-host-0.5.2+1.21.1-neoforge.jar"
