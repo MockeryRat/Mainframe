@@ -2873,10 +2873,6 @@ file = "mods/NaturesCompass-1.21.1-3.4.0-neoforge.jar"
 hash = "0e249ac11b2f916c5570d9679e188da652fa5664ba9cdb7be5dc9ff69497539c"
 
 [[files]]
-file = "mods/NeoFullbright-1.0.0-multiloader.jar"
-hash = "5f67edc7d849ac1d0504f51730b53fb2f321a5e06484777de22d7fd7889b13d6"
-
-[[files]]
 file = "mods/NoreQuest-0.1.1.jar"
 hash = "140d4927398bca4bce9a4b0f28daeca439d70438244b45e7c96d65696b8d3bc3"
 
@@ -3745,5 +3741,5 @@ file = "resourcepacks/Joyful Motions.zip"
 hash = "10f47ebac20bbfee8931660a035f939f7611efddaaaa12b267696685919ac16d"
 
 [[files]]
-file = "resourcepacks/ccc.zip"
-hash = "4a78c8af8a1810229fd955b656ec675ed99a30c780b666b92704a58d84af9371"
+file = "resourcepacks/Remodeled Trains.zip"
+hash = "cc1e46e235a1c710b03a3f35727bb075c6b23e42c2df39306eb0163e2d415480"
