@@ -3177,6 +3177,10 @@ file = "mods/create_flight_control-neoforge-0.8.5.jar"
 hash = "d8bb4d474ae798b4fd12eb5e5e4f34e7d4b63d451a236d37516f73f194cf5cc4"
 
 [[files]]
+file = "mods/create_jetpack-forge-5.2.1.jar"
+hash = "cf99c1c4943230c6b1d88527da72c3a9db908d76bcaf4e3fefe345ac8a3c9081"
+
+[[files]]
 file = "mods/create_mobile_packages-1.21.1-0.7.8.jar"
 hash = "74a03a7d8112fd9a93d163ce73f34f43b4a0e44f2df6c595cc7ba1a24b40d095"
 
@@ -3539,6 +3543,10 @@ hash = "77eadbbb7cbd7298d9a99070ebde552b765dd91bdad5054c9f845a17d2931765"
 [[files]]
 file = "mods/particlerain-4.0.4+1.21.1-neoforge.jar"
 hash = "a14df1ac5a47ebad501b3f2b8e8d008317de220b6b209d56ac8f445970851421"
+
+[[files]]
+file = "mods/pipesnphysics-3.2.1.jar"
+hash = "931daa5e3a1defd1fa8ade2e42f081fc84c01d3f2378d9e835ea6667443255df"
 
 [[files]]
 file = "mods/pointblank-neoforge-1.21-2.2.0.jar"
