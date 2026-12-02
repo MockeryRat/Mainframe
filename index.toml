@@ -3065,6 +3065,10 @@ file = "mods/ccgraphics-1.21.1-forge-0.2.1.jar"
 hash = "c322afe1615218493076c381c2d23a69e9826eda21a2b69c5926206d7a36efd5"
 
 [[files]]
+file = "mods/ccredstonelinkbridge-neoforge-1.1.0.jar"
+hash = "fa39cc1a876ac8c13094c0baf4a6a2b02a04b626ac4fd9df29750f79628d3cbb"
+
+[[files]]
 file = "mods/chat_heads-0.15.7-neoforge-1.21.jar"
 hash = "02e10437ceeed34e14e0efe206204658e4b8aa8ee7df10f2a9e28ac20f1b0391"
 
