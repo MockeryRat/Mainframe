@@ -2805,6 +2805,10 @@ file = "mods/ColdSweat-2.4.5.jar"
 hash = "94998dcaa29fe02ef1c610b775c0134ecece4249271773af216be6c8ff0c0f17"
 
 [[files]]
+file = "mods/Controlling-neoforge-1.21.1-19.0.7.jar"
+hash = "369bbadd4b389884dcbe84f3d9fb0133167af9bc9b37d6912f44d35c9bb62aef"
+
+[[files]]
 file = "mods/Create Encased-1.21.1-1.10.1-fix1.jar"
 hash = "4dc71dd8620465d89b9914761c5d133e246d1eeadd8d648cba53e094982f0f28"
 
