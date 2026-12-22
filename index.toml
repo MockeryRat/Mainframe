@@ -3685,8 +3685,8 @@ file = "mods/particlerain-4.0.5+1.21.1-neoforge.jar"
 hash = "ca265f049e0ee3624c00afb7a2f7d673c2e2723c87f7751e0209512948e90b2a"
 
 [[files]]
-file = "mods/pipesnphysics-3.2.1.jar"
-hash = "931daa5e3a1defd1fa8ade2e42f081fc84c01d3f2378d9e835ea6667443255df"
+file = "mods/pipesnphysics-3.4.0.jar"
+hash = "aae6b5150267b54d6aa286b1d4c2f5e71579e3fb95005451ec4d858ff9a47ae7"
 
 [[files]]
 file = "mods/pointblank-neoforge-1.21-2.2.0.jar"
