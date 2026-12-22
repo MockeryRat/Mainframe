@@ -3361,10 +3361,6 @@ file = "mods/create_vibrant_vaults-0.3.2.jar"
 hash = "cebf5d1d1793fbfc2ee25b63d6f929910ad04ff72da5c1a6987d33961708cff1"
 
 [[files]]
-file = "mods/create_walking_steel-2.0.1.jar"
-hash = "1c52f6103d36cb7081ef4069ed04a20e3f9a3624e694254cf6443005410a8c44"
-
-[[files]]
 file = "mods/createadvancedoptimization-1.7.jar"
 hash = "b06523ae3f565776e95ad60dd33d513bcad34200158ed72d8a214c0b33ee9031"
 
