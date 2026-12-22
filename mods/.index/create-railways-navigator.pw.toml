@@ -1,0 +1,21 @@
+filename = 'createrailwaysnavigator-0.10.1-beta-mc1.21.1-neoforge.jar'
+name = 'Create Railways Navigator'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'beta'
+x-prismlauncher-version-number = 'Create Railways Navigator 0.10.1-beta+mc1.21.1 (NeoForge)'
+
+[download]
+hash = 'aa3e6b60b89a29aefd0a9bb9781195f71affdbb5'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9870420
+project-id = 935929
+
+[[x-prismlauncher-dependencies]]
+addonId = '946163'
+type = 'REQUIRED'

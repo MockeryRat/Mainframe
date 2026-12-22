@@ -1,0 +1,19 @@
+filename = 'dragonlib-3.1.0-beta.3-mc1.21.1-neoforge.jar'
+name = 'DragonLib'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Beta'
+x-prismlauncher-version-number = 'DragonLib 3.1.0-beta.3+mc1.21.1 (NeoForge)'
+
+[download]
+hash = '743bb59133c0b127549deca550ebae38d49ae08d'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 10338157
+project-id = 946163

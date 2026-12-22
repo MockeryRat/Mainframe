@@ -1,0 +1,19 @@
+filename = 'CarbonConfig-Neoforge-1.21.1-2.1.0.jar'
+name = 'Carbon Config Library'
+side = ''
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '2.1.0'
+
+[download]
+hash = '353389a3e1aacead6c1301445281c5dc06f449bffa45b27eac98753eba88df3743a2dc42f4d92a39bbef9ccb462294c3c76a51f655310ba5fca2bce3b3a8ecb3'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/1jDdpgcc/versions/cnCG5wio/CarbonConfig-Neoforge-1.21.1-2.1.0.jar'
+
+[update.modrinth]
+mod-id = '1jDdpgcc'
+version = 'cnCG5wio'

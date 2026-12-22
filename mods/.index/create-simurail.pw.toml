@@ -1,0 +1,22 @@
+filename = 'simurail-0.1.10+mc1.21.1.jar'
+name = 'Create Simurail'
+side = ''
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Beta'
+x-prismlauncher-version-number = '0.1.10+mc1.21.1'
+
+[download]
+hash = 'a95cea1d151a847a22db726c6286d4e310d2045f16a9e75f487b00b51523ce2707b60fc6c2c9b9ce42c86ad1ab97a064bbe0ba74f7603bf54207cff4214184a5'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/Y1cfijof/versions/Vvqn2Qyr/simurail-0.1.10%2Bmc1.21.1.jar'
+
+[update.modrinth]
+mod-id = 'Y1cfijof'
+version = 'Vvqn2Qyr'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'oWaK0Q19'
+type = 'REQUIRED'

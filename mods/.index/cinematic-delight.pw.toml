@@ -1,0 +1,26 @@
+filename = 'cinematic-delight-0.3.0-neoforge1.21.1.jar'
+name = 'Cinematic Delight'
+side = 'client'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'cinematic-delight-0.3.0-neoforge1.21.1.jar'
+
+[download]
+hash = 'da62d29a906fa26c6dd37ca9b988d30175db4aef'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9971115
+project-id = 1776645
+
+[[x-prismlauncher-dependencies]]
+addonId = '398521'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1743441'
+type = 'OPTIONAL'

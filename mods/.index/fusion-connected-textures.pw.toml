@@ -1,0 +1,19 @@
+filename = 'fusion-1.3.18-neoforge-mc1.21.1.jar'
+name = 'Fusion'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'Fusion 1.3.18 for NeoForge 1.21.1'
+
+[download]
+hash = 'ffe20b476d65a70361e31f7a7972c395f9adfd3c'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 10397252
+project-id = 854949

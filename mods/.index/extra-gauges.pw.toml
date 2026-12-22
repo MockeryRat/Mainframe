@@ -1,0 +1,26 @@
+filename = 'extra_gauges-2.4.0.jar'
+name = 'Create: Extra Gauges'
+side = ''
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '2.4.0'
+
+[download]
+hash = '487bd7e2cad91974546ee1cc7da17aa8a7b6536fbf4e7629f40640b779cbca543139bfe24e233e524a8cbc9670aa40b23dc60a9aa7ab0d7f978dfbf77feba956'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/6YJgomwt/versions/FqBSRGjT/extra_gauges-2.4.0.jar'
+
+[update.modrinth]
+mod-id = '6YJgomwt'
+version = 'FqBSRGjT'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'LNytGWDc'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'OZhUIuou'
+type = 'REQUIRED'

@@ -1,0 +1,19 @@
+filename = 'cupboard-1.21.1-4.4.jar'
+name = 'Cupboard mod'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'cupboard-1.21.1-4.4.jar'
+
+[download]
+hash = '2a2edafd91e922b76ef976a7edefa66f3aaa6f5f'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 10414983
+project-id = 326652
