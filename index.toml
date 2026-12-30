@@ -3213,6 +3213,10 @@ file = "mods/chipped-neoforge-1.21.1-4.0.2.jar"
 hash = "18ac6fd6b30db4922ccc6ee8bea5b113f69587505b7529834f37ace506427291"
 
 [[files]]
+file = "mods/chisels-and-bits-neoforge-21.1.43.jar"
+hash = "509e8abfd86cd80e454db0b79ac50f73fe85032ccc334c60abb77956626bbd35"
+
+[[files]]
 file = "mods/cinecreate-0.1.1-neoforge-1.21.1.jar"
 hash = "d2b302188b1b4c7cc954836547ec6579a39614ca18b6c692b410eeea506d9437"
 
